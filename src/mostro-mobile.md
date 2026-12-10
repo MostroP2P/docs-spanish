@@ -9,7 +9,7 @@
 - **Android** (7.0 o posterior): [Zapstore](https://zapstore.dev/apps/foundation.mostro.app) o el APK en [GitHub Releases](https://github.com/MostroP2P/app/releases/latest) (`arm64-v8a` para casi cualquier teléfono, `armeabi-v7a` para los antiguos de 32 bits).
 - **iOS** (14 o posterior): todavía no hay versión en la App Store. La release incluye un archivo `.ipa` que puedes instalar con AltStore, Sideloadly o Xcode. Las instalaciones firmadas con un Apple ID gratuito caducan a los 7 días, y en ellas las notificaciones push no funcionan.
 - **Windows, macOS y Linux**: [GitHub Releases](https://github.com/MostroP2P/app/releases/latest). Los builds todavía no están firmados por Apple ni por Microsoft, así que el primer arranque requiere un paso extra (en Windows, *Más información → Ejecutar de todas formas*; en macOS, quita la marca de cuarentena como explican las notas de la release).
-- **Web**: [mostro.network/app](https://mostro.network/app/). Siempre ejecuta el build de desarrollo más reciente, y puedes instalarla como app desde el navegador.
+- **Web**: [app.mostro.network](https://app.mostro.network/). Siempre ejecuta el build de desarrollo más reciente, y puedes instalarla como app desde el navegador.
 
 Cada release incluye un archivo `SHA256SUMS.txt` para verificar tu descarga. Descarga solo desde estas fuentes oficiales.
 
